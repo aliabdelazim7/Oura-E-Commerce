@@ -1,0 +1,21 @@
+{
+  "name": "oura-perfumes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Oura - Perfumes: Minimal Next.js e-commerce demo with cart, checkout, and email order API.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "echo \"No linter configured for demo\""
+  },
+  "dependencies": {
+    "next": "^13.5.11",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "sass": "^1.77.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
